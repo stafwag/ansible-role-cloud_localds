@@ -1,11 +1,11 @@
 ---
 - name: Install cloud_localds
-  gather_facts: true 
+  gather_facts: true
   hosts: localhost
   become: true
   tasks:
     - name: Install the requirements
-      include_role:
+      ansible.builtin.include_role:
         name: "{{ _role }}"
         tasks_from:
           install
